@@ -1,0 +1,118 @@
+/* Wrapper */
+.crud { 
+  max-width: 1200px; 
+  margin: 0 auto;
+  background: #141414; 
+  color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+.crud__title { 
+  margin: 0 0 6px 0; 
+  font-size: 1.8rem; 
+  color: #e50914; 
+}
+.crud__subtitle { 
+  margin: 0 0 16px 0; 
+  color: #b3b3b3; 
+}
+
+/* Form */
+.crud__form { margin-bottom: 16px; }
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.form-row.one-col { grid-template-columns: 1fr; }
+
+.form-field { display: flex; flex-direction: column; }
+.label { font-size: .9rem; color: #ddd; margin-bottom: 4px; }
+
+.input,
+.select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: #222;
+  color: #fff;
+  outline: none;
+}
+.input:focus, .select:focus, textarea:focus {
+  border-color: #e50914;
+  box-shadow: 0 0 0 3px rgba(229,9,20,.3);
+}
+
+.actions { display: flex; gap: 8px; margin-top: 6px; }
+
+/* Buttons */
+.btn {
+  padding: 10px 14px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background .2s;
+}
+.btn-primary {
+  background: #e50914;
+  color: #fff;
+}
+.btn-primary:hover { background: #f40612; }
+.btn-ghost { background: #333; color: #fff; }
+.btn-small { padding: 6px 10px; font-size: .85rem; }
+
+/* Table */
+.table { 
+  width: 100%; 
+  border-collapse: collapse; 
+  margin-top: 16px; 
+  background: #222;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.th, .td { 
+  border-bottom: 1px solid #333; 
+  padding: 12px; 
+  text-align: left; 
+  font-size: .95rem; 
+}
+.th { color: #e5e5e5; }
+.td { color: #b3b3b3; }
+
+.row-actions { display: flex; gap: 8px; }
+
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 16px;
+  margin-top: 20px;
+}
+.movie-card {
+  background: #222;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform .2s;
+}
+.movie-card:hover { transform: scale(1.05); }
+.poster {
+  width: 100%;
+  display: block;
+}
+.movie-info {
+  padding: 10px;
+}
+.movie-info .title {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #fff;
+}
+.movie-info .desc {
+  font-size: .85rem;
+  color: #b3b3b3;
+}
